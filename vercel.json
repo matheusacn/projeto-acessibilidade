@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "matheus-acessibilidade-mobility",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

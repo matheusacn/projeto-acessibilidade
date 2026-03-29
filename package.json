@@ -1,0 +1,15 @@
+{
+  "name": "pagina-acessibilidade-matheus",
+  "version": "1.0.0",
+  "description": "Página de acessibilidade baseada em um experimento social de mobilidade.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "author": "Matheus A.C. Nascimento",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
